@@ -1,0 +1,6 @@
+streamlit
+pyspark
+pandas
+matplotlib
+seaborn
+folium
